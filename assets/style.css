@@ -86,8 +86,9 @@ nav {
   display: flex;
   align-items: center;
   gap: 28px;
-  color: #fff;
+  color: #000;
   font-size: 15px;
+  font-weight:bold;
 }
 .btn {
   border: 0;
@@ -120,9 +121,10 @@ nav {
 }
 .menu {
   display: none;
-  color: #fff;
+  color: #000;
+  font-weight:bold;
   background: none;
-  border: 1px solid #ffffff55;
+  border: 1px solid #00000055;
   border-radius: 6px;
   padding: 9px 12px;
 }
@@ -995,12 +997,15 @@ input {
   --ink: #14271f;
 }
 header {
-  background: linear-gradient(110deg, #021613 0%, #102f29 60%, #1d3832 100%);
+/*background: linear-gradient(110deg, #021613 0%, #102f29 60%, #1d3832 100%);*/
+/*background: linear-gradient(110deg, #021613 0%, #416F2E 60%, #1d3832 100%);*/
+background: #fff;
 }
 .brand {
   width: 220px;
   padding: 8px 12px;
-  background: #f2f3e9;
+  /*background: #f2f3e9;*/
+  background: #fff;
   border-radius: 6px;
 }
 .brand img {
