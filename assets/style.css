@@ -1076,7 +1076,8 @@ background: #fff;
     width: 176px;
   }
   nav {
-    background: #0b2d25;
+    /*background: #0b2d25;*/
+	background: #fff;
   }
 }
 @media (max-width: 620px) {
