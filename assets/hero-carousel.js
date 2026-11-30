@@ -6,7 +6,7 @@
   const dots = [...root.querySelectorAll("[data-hero-dot]")];
   const status = root.querySelector("[data-hero-status]");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-  const interval = 5000;
+  const interval = 10000;
   let current = 0;
   let inView = true;
   let timer = null;
